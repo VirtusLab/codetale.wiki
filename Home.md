@@ -4,4 +4,4 @@ Supported IDE's:
 - VSCode
 - IntelliJ (2020.2+)
 
-[Installation](#Installation)
+[Installation](Installation)
